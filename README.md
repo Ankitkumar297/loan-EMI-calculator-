@@ -45,4 +45,3 @@ The first EMI defaults to the first day of the next calendar month. A custom fir
 Loan type rate presets are illustrative, editable values, not live lender offers. The lowest cost marker in offer comparison is a mathematical comparison, not a lending recommendation. The model excludes prepayment penalties, other fees, insurance, taxes, changes in interest rates, payment holidays, and lender-specific rounding or disbursement rules. Actual lender terms and dates may differ.
 
 All calculations run locally. Last and saved configurations use `localStorage`. Share URLs contain only calculator parameters, not personal information. The PDF summarizes the base loan configuration; the CSV contains the full schedule.
-
